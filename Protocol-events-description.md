@@ -1,5 +1,6 @@
 ## Generic events
 ### Generic error
+**Response:**
 No `eventId` field and no `data` field
 ```javascript
 {
@@ -11,9 +12,9 @@ No `eventId` field and no `data` field
 }
 ```
 ## User events
-Fields `login` and `pass` are plaintext
-
+### Authenticate by login/pass
 **Request:**
+Fields `login` and `pass` are plaintext
 ```javascript
 {
     "eventId": 1,
@@ -36,7 +37,8 @@ Fields `login` and `pass` are plaintext
     }
 }
 ```
-### Authenticate by token request
+### Authenticate by token
+**Request:**
 ```javascript
 {
     "eventId": 3,
@@ -46,7 +48,7 @@ Fields `login` and `pass` are plaintext
     }
 }
 ```
-### Authenticate by token response
+**Response:**
 ```javascript
 {
     "eventId": 4,
@@ -57,7 +59,8 @@ Fields `login` and `pass` are plaintext
     }
 }
 ```
-### Logout request
+### Logout
+**Request:**
 ```javascript
 {
     "eventId": 5,
@@ -67,7 +70,7 @@ Fields `login` and `pass` are plaintext
     }
 }
 ```
-### Logout response
+**Response:**
 ```javascript
 {
     "eventId": 6,
@@ -77,7 +80,8 @@ Fields `login` and `pass` are plaintext
     }
 }
 ```
-### Change password request
+### Change password
+**Request:**
 ```javascript
 {
     "eventId": 7,
@@ -88,7 +92,7 @@ Fields `login` and `pass` are plaintext
     }
 }
 ```
-### Change password response
+**Response:**
 ```javascript
 {
     "eventId": 8,
@@ -98,7 +102,8 @@ Fields `login` and `pass` are plaintext
     }
 }
 ```
-### Get user list request
+### Get user list
+**Request:**
 ```javascript
 {
     "eventId": 9,
@@ -106,7 +111,7 @@ Fields `login` and `pass` are plaintext
     "data": {}
 }
 ```
-### Get user list response
+**Response:**
 Group can be: "user", "admin"
 ```javascript
 {
@@ -126,7 +131,8 @@ Group can be: "user", "admin"
     }
 }
 ```
-### Get user permissions request
+### Get user permissions
+**Request:**
 ```javascript
 {
     "eventId": 11,
@@ -136,7 +142,7 @@ Group can be: "user", "admin"
     }
 }
 ```
-### Get user permissions response
+**Response:**
 ```javascript
 {
     "eventId": 12,
@@ -154,7 +160,8 @@ Group can be: "user", "admin"
     }
 }
 ```
-### Set user permissions request
+### Set user permissions
+**Request:**
 ```javascript
 {
     "eventId": 13,
@@ -172,7 +179,7 @@ Group can be: "user", "admin"
     }
 }
 ```
-### Set user permissions response
+**Response:**
 ```javascript
 {
     "eventId": 14,
@@ -182,7 +189,8 @@ Group can be: "user", "admin"
     }
 }
 ```
-### Change group request
+### Change group
+**Request:**
 ```javascript
 {
     "eventId": 15,
@@ -193,7 +201,7 @@ Group can be: "user", "admin"
     }
 }
 ```
-### Change group response
+**Response:**
 ```javascript
 {
     "eventId": 16,
@@ -203,7 +211,8 @@ Group can be: "user", "admin"
     }
 }
 ```
-### Disable user request
+### Disable user
+**Request:**
 ```javascript
 {
     "eventId": 17,
@@ -214,7 +223,7 @@ Group can be: "user", "admin"
     }
 }
 ```
-### Disable user response
+**Response:**
 ```javascript
 {
     "eventId": 18,
@@ -224,7 +233,8 @@ Group can be: "user", "admin"
     }
 }
 ```
-### Generate user APIAccessSecretKey request
+### Generate user APIAccessSecretKey
+**Request:**
 ```javascript
 {
     "eventId": 19,
@@ -234,7 +244,7 @@ Group can be: "user", "admin"
     }
 }
 ```
-### Generate user APIAccessSecretKey response
+**Response:**
 ```javascript
 {
     "eventId": 20,
@@ -246,7 +256,8 @@ Group can be: "user", "admin"
 }
 ```
 ## CIS events
-### Get project list request
+### Get project list
+**Request:**
 ```javascript
 {
     "eventId": 65,
@@ -254,7 +265,7 @@ Group can be: "user", "admin"
     "data": {}
 }
 ```
-### Get project list response
+**Response:**
 ```javascript
 {
     "eventId": 66,
@@ -269,7 +280,8 @@ Group can be: "user", "admin"
     }
 }
 ```
-### Get project info request
+### Get project info
+**Request:**
 ```javascript
 {
     "eventId": 67,
@@ -279,7 +291,7 @@ Group can be: "user", "admin"
     }
 }
 ```
-### Get project info response
+**Response:**
 ```javascript
 {
     "eventId": 68,
@@ -301,7 +313,8 @@ Group can be: "user", "admin"
     }
 }
 ```
-### Get job info request
+### Get job info
+**Request:**
 ```javascript
 {
     "eventId": 69,
@@ -312,7 +325,7 @@ Group can be: "user", "admin"
     }
 }
 ```
-### Get job info response
+**Response:**
 ```javascript
 {
     "eventId": 70,
@@ -342,7 +355,8 @@ Group can be: "user", "admin"
     }
 }
 ```
-### Run job request
+### Run job
+**Request:**
 ```javascript
 {
     "eventId": 71,
@@ -359,7 +373,7 @@ Group can be: "user", "admin"
     }
 }
 ```
-### Run job response
+**Response:**
 ```javascript
 {
     "eventId": 72,
@@ -369,7 +383,8 @@ Group can be: "user", "admin"
     }
 }
 ```
-### Rename job request
+### Rename job
+**Request:**
 ```javascript
 {
     "eventId": 73,
@@ -381,7 +396,7 @@ Group can be: "user", "admin"
     }
 }
 ```
-### Rename job response
+**Response:**
 ```javascript
 {
     "eventId": 74,
@@ -391,7 +406,8 @@ Group can be: "user", "admin"
     }
 }
 ```
-### Get build info request
+### Get build info
+**Request:**
 ```javascript
 {
     "eventId": 75,
@@ -403,7 +419,7 @@ Group can be: "user", "admin"
     }
 }
 ```
-### Get build info response
+**Response:**
 ```javascript
 {
     "eventId": 76,
