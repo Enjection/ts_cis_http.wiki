@@ -3,7 +3,7 @@ No 'eventId' field and no 'data' field
 ```json
 {
     "eventId": -1,
-    "transanctionId": 0
+    "transanctionId": 0,
     "data": {
         "errorMessage": string
     }
