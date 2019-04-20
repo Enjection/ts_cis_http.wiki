@@ -1,6 +1,7 @@
 ## Generic events
 ### Generic error
 **Response:**
+
 No `eventId` field and no `data` field
 ```javascript
 {
@@ -14,6 +15,7 @@ No `eventId` field and no `data` field
 ## User events
 ### Authenticate by login/pass
 **Request:**
+
 Fields `login` and `pass` are plaintext
 ```javascript
 {
