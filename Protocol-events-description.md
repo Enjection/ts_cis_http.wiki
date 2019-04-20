@@ -18,7 +18,7 @@ Fields `login` and `pass` are plaintext
     "eventId": 1,
     "transanctionId": int,
     "data": {
-        "login": string,
+        "username": string,
         "pass": string
     }
 }
@@ -82,8 +82,8 @@ Fields `login` and `pass` are plaintext
     "eventId": 7,
     "transanctionId": int,
     "data": {
-        "oldPass": string,
-        "newPass": string
+        "oldPassword": string,
+        "newPassword": string
     }
 }
 ```
@@ -114,7 +114,7 @@ Group can be: "user", "admin"
     "data": {
         "users": [
             {
-                "name": string,
+                "username": string,
                 "email": string,
                 "group": string,
                 "disabled": bool,
@@ -131,7 +131,7 @@ Group can be: "user", "admin"
     "eventId": 11,
     "transanctionId": int,
     "data": {
-        "name": string
+        "username": string
     }
 }
 ```
@@ -143,7 +143,7 @@ Group can be: "user", "admin"
     "data": {
         "permissions": [
             {
-                "name": string,
+                "project": string,
                 "read": bool,
                 "write": bool,
                 "execute": bool
@@ -162,7 +162,7 @@ Group can be: "user", "admin"
         "name": string,
         "permissions": [
             {
-                "name": string,
+                "project": string,
                 "read": bool,
                 "write": bool,
                 "execute": bool
@@ -187,7 +187,7 @@ Group can be: "user", "admin"
     "eventId": 15,
     "transanctionId": int,
     "data": {
-        "name": string,
+        "username": string,
         "group": string
     }
 }
@@ -208,7 +208,7 @@ Group can be: "user", "admin"
     "eventId": 17,
     "transanctionId": int,
     "data": {
-        "name": string,
+        "username": string,
         "state": bool
     }
 }
@@ -229,7 +229,7 @@ Group can be: "user", "admin"
     "eventId": 19,
     "transanctionId": int,
     "data": {
-        "name": string,
+        "username": string,
     }
 }
 ```
@@ -375,8 +375,8 @@ Group can be: "user", "admin"
     "transanctionId": int,
     "data": {
         "project": string,
-        "job": string,
-        "name": string
+        "oldName": string,
+        "newName": string
     }
 }
 ```
