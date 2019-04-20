@@ -11,7 +11,6 @@ Event Id | Changes
 15 | field `name` renamed to `username`
 17 | field `name` renamed to `username`
 19 | field `name` renamed to `username`
-73 | field `job` renamed to `oldName`
- | field `name` renamed to `newName`
+73 | field `job` renamed to `oldName`\nfield `name` renamed to `newName`
 
 ### 20.04.19 14:38 initial release
