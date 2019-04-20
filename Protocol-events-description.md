@@ -9,8 +9,8 @@ No `eventId` field and no `data` field
         "errorMessage": string
     }
 }
-## User events
 ```
+## User events
 ### Authenticate by login/pass request
 Fields `login` and `pass` are plaintext
 ```javascript
