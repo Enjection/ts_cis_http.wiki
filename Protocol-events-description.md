@@ -1,3 +1,4 @@
+## Generic events
 ### Generic error
 No 'eventId' field and no 'data' field
 ```javascript
@@ -8,6 +9,7 @@ No 'eventId' field and no 'data' field
         "errorMessage": string
     }
 }
+## User events
 ```
 ### Authenticate by login/pass request
 Fields 'login' and 'pass' are plaintext
@@ -242,6 +244,7 @@ Group can be: "user", "admin"
     }
 }
 ```
+## CIS events
 ### Get project list request
 ```javascript
 {
