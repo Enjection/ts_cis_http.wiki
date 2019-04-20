@@ -11,8 +11,9 @@ No `eventId` field and no `data` field
 }
 ```
 ## User events
-### Authenticate by login/pass request
 Fields `login` and `pass` are plaintext
+
+**Request:**
 ```javascript
 {
     "eventId": 1,
@@ -23,7 +24,7 @@ Fields `login` and `pass` are plaintext
     }
 }
 ```
-### Authenticate by login/pass response
+**Response:**
 ```javascript
 {
     "eventId": 2,
