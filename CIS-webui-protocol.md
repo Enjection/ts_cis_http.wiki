@@ -1,4 +1,4 @@
-## common message template
+## Common message template
 ```json
 {
     "eventId": int,
