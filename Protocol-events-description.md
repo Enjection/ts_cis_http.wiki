@@ -11,7 +11,7 @@ No 'eventId' field and no 'data' field
 ```
 ### Authenticate by login/pass request
 Fields 'login' and 'pass' are plaintext
-```json
+```javascript
 {
     "eventId": 1,
     "transanctionId": int,
@@ -22,7 +22,7 @@ Fields 'login' and 'pass' are plaintext
 }
 ```
 ### Authenticate by login/pass response
-```json
+```javascript
 {
     "eventId": 2,
     "transanctionId": int,
@@ -34,7 +34,7 @@ Fields 'login' and 'pass' are plaintext
 }
 ```
 ### Authenticate by token request
-```json
+```javascript
 {
     "eventId": 3,
     "transanctionId": int,
@@ -44,7 +44,7 @@ Fields 'login' and 'pass' are plaintext
 }
 ```
 ### Authenticate by token response
-```json
+```javascript
 {
     "eventId": 4,
     "transanctionId": int,
@@ -55,7 +55,7 @@ Fields 'login' and 'pass' are plaintext
 }
 ```
 ### Logout request
-```json
+```javascript
 {
     "eventId": 5,
     "transanctionId": int,
@@ -65,7 +65,7 @@ Fields 'login' and 'pass' are plaintext
 }
 ```
 ### Logout response
-```json
+```javascript
 {
     "eventId": 6,
     "transanctionId": int,
@@ -75,7 +75,7 @@ Fields 'login' and 'pass' are plaintext
 }
 ```
 ### Change password request
-```json
+```javascript
 {
     "eventId": 7,
     "transanctionId": int,
@@ -86,7 +86,7 @@ Fields 'login' and 'pass' are plaintext
 }
 ```
 ### Change password response
-```json
+```javascript
 {
     "eventId": 8,
     "transanctionId": int,
@@ -96,7 +96,7 @@ Fields 'login' and 'pass' are plaintext
 }
 ```
 ### Get user list request
-```json
+```javascript
 {
     "eventId": 9,
     "transanctionId": int,
@@ -105,7 +105,7 @@ Fields 'login' and 'pass' are plaintext
 ```
 ### Get user list response
 Group can be: "user", "admin"
-```json
+```javascript
 {
     "eventId": 10,
     "transanctionId": int,
@@ -124,7 +124,7 @@ Group can be: "user", "admin"
 }
 ```
 ### Get user permissions request
-```json
+```javascript
 {
     "eventId": 11,
     "transanctionId": int,
@@ -134,7 +134,7 @@ Group can be: "user", "admin"
 }
 ```
 ### Get user permissions response
-```json
+```javascript
 {
     "eventId": 12,
     "transanctionId": int,
@@ -152,7 +152,7 @@ Group can be: "user", "admin"
 }
 ```
 ### Set user permissions request
-```json
+```javascript
 {
     "eventId": 13,
     "transanctionId": int,
@@ -170,7 +170,7 @@ Group can be: "user", "admin"
 }
 ```
 ### Set user permissions response
-```json
+```javascript
 {
     "eventId": 14,
     "transanctionId": int,
@@ -180,7 +180,7 @@ Group can be: "user", "admin"
 }
 ```
 ### Change group request
-```json
+```javascript
 {
     "eventId": 15,
     "transanctionId": int,
@@ -191,7 +191,7 @@ Group can be: "user", "admin"
 }
 ```
 ### Change group response
-```json
+```javascript
 {
     "eventId": 16,
     "transanctionId": int,
@@ -201,7 +201,7 @@ Group can be: "user", "admin"
 }
 ```
 ### Disable user request
-```json
+```javascript
 {
     "eventId": 17,
     "transanctionId": int,
@@ -212,7 +212,7 @@ Group can be: "user", "admin"
 }
 ```
 ### Disable user response
-```json
+```javascript
 {
     "eventId": 18,
     "transanctionId": int,
@@ -222,7 +222,7 @@ Group can be: "user", "admin"
 }
 ```
 ### Generate user APIAccessSecretKey request
-```json
+```javascript
 {
     "eventId": 19,
     "transanctionId": int,
@@ -232,7 +232,7 @@ Group can be: "user", "admin"
 }
 ```
 ### Generate user APIAccessSecretKey response
-```json
+```javascript
 {
     "eventId": 20,
     "transanctionId": int,
@@ -243,7 +243,7 @@ Group can be: "user", "admin"
 }
 ```
 ### Get project list request
-```json
+```javascript
 {
     "eventId": 65,
     "transanctionId": int,
@@ -251,7 +251,7 @@ Group can be: "user", "admin"
 }
 ```
 ### Get project list response
-```json
+```javascript
 {
     "eventId": 66,
     "transanctionId": int,
@@ -266,7 +266,7 @@ Group can be: "user", "admin"
 }
 ```
 ### Get project info request
-```json
+```javascript
 {
     "eventId": 67,
     "transanctionId": int,
@@ -276,7 +276,7 @@ Group can be: "user", "admin"
 }
 ```
 ### Get project info response
-```json
+```javascript
 {
     "eventId": 68,
     "transanctionId": int,
@@ -298,7 +298,7 @@ Group can be: "user", "admin"
 }
 ```
 ### Get job info request
-```json
+```javascript
 {
     "eventId": 69,
     "transanctionId": int,
@@ -309,7 +309,7 @@ Group can be: "user", "admin"
 }
 ```
 ### Get job info response
-```json
+```javascript
 {
     "eventId": 70,
     "transanctionId": int,
@@ -339,7 +339,7 @@ Group can be: "user", "admin"
 }
 ```
 ### Run job request
-```json
+```javascript
 {
     "eventId": 71,
     "transanctionId": int,
@@ -356,7 +356,7 @@ Group can be: "user", "admin"
 }
 ```
 ### Run job response
-```json
+```javascript
 {
     "eventId": 72,
     "transanctionId": int,
@@ -366,7 +366,7 @@ Group can be: "user", "admin"
 }
 ```
 ### Rename job request
-```json
+```javascript
 {
     "eventId": 73,
     "transanctionId": int,
@@ -378,7 +378,7 @@ Group can be: "user", "admin"
 }
 ```
 ### Rename job response
-```json
+```javascript
 {
     "eventId": 74,
     "transanctionId": int,
@@ -388,7 +388,7 @@ Group can be: "user", "admin"
 }
 ```
 ### Get build info request
-```json
+```javascript
 {
     "eventId": 75,
     "transanctionId": int,
@@ -400,7 +400,7 @@ Group can be: "user", "admin"
 }
 ```
 ### Get build info response
-```json
+```javascript
 {
     "eventId": 76,
     "transanctionId": int,
