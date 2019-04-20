@@ -1,5 +1,5 @@
 ## Common message template
-```json
+```javascript
 {
     "eventId": int,
     "transanctionId": int,
