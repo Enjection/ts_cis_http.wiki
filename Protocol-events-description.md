@@ -49,7 +49,7 @@ Fields 'login' and 'pass' are plaintext
     "eventId": 4,
     "transanctionId": int,
     "data": {
-        "group": string
+        "group": string,
         "errorMessage": string
     }
 }
@@ -118,7 +118,7 @@ Group can be: "user", "admin"
                 "disabled": bool,
                 "APIAccessSecretKey": string
             }
-        ]
+        ],
         "errorMessage": string
     }
 }
@@ -146,7 +146,7 @@ Group can be: "user", "admin"
                 "write": bool,
                 "execute": bool
             }
-        ]
+        ],
         "errorMessage": string
     }
 }
@@ -260,7 +260,7 @@ Group can be: "user", "admin"
             {
                 "name": string,
             }
-        ]
+        ],
         "errorMessage": string
     }
 }
@@ -292,7 +292,7 @@ Group can be: "user", "admin"
             {
                 "name": string,
             }
-        ]
+        ],
         "errorMessage": string
     }
 }
@@ -320,7 +320,7 @@ Group can be: "user", "admin"
                 "binary": bool,
                 "link": string
             }
-        ]
+        ],
         "params": [
             {
                 "name": string,
@@ -345,7 +345,7 @@ Group can be: "user", "admin"
     "transanctionId": int,
     "data": {
         "project": string,
-        "job": string
+        "job": string,
         "params": [
             {
                 "name": string,
