@@ -1,5 +1,3 @@
-# CIS webui protocol
-
 ## common message template
 ```json
 {
