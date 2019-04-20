@@ -1,6 +1,6 @@
-#CIS webui protocol
+# CIS webui protocol
 
-##common message template
+## common message template
 ```json
 {
     "eventId": int,
@@ -15,7 +15,7 @@ If any error happen then "errorMessage" in "data" must be non-empty string
 
 Default transaction id for notification is 0
 
-##Events:
+## Events:
     <0: errors
         -1 - generic error
     0 - reserved
