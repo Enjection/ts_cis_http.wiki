@@ -3,7 +3,7 @@ Event Id | Changes
 --- | ---
 1 | field `login` renamed to `username`
 7 | field `oldPass` renamed to `oldPassword`
- | field `newPass` renamed to `newPassword`
+field `newPass` renamed to `newPassword`
 10 | field `user` renamed to `username`
 11 | field `user` renamed to `username`
 12 | field `name` renamed to `project`
@@ -11,6 +11,7 @@ Event Id | Changes
 15 | field `name` renamed to `username`
 17 | field `name` renamed to `username`
 19 | field `name` renamed to `username`
-73 | field `job` renamed to `oldName`\nfield `name` renamed to `newName`
+73 | field `job` renamed to `oldName`
+field `name` renamed to `newName`
 
 ### 20.04.19 14:38 initial release
