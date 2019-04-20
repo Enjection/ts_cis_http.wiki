@@ -1,6 +1,6 @@
 ### Generic error
 No 'eventId' field and no 'data' field
-```json
+```javascript
 {
     "eventId": -1,
     "transanctionId": 0,
