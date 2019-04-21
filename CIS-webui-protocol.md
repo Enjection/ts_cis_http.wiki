@@ -2,7 +2,7 @@
 ```javascript
 {
     "eventId": int,
-    "transanctionId": int,
+    "transactionId": int,
     "data": {
         ...
     }
