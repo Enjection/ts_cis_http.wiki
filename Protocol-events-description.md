@@ -6,7 +6,7 @@ No `eventId` field and no `data` field
 ```javascript
 {
     "eventId": -1,
-    "transanctionId": 0,
+    "transactionId": 0,
     "data": {
         "errorMessage": string
     }
@@ -20,7 +20,7 @@ Fields `login` and `pass` are plaintext
 ```javascript
 {
     "eventId": 1,
-    "transanctionId": int,
+    "transactionId": int,
     "data": {
         "username": string,
         "pass": string
@@ -31,7 +31,7 @@ Fields `login` and `pass` are plaintext
 ```javascript
 {
     "eventId": 2,
-    "transanctionId": int,
+    "transactionId": int,
     "data": {
         "token": string,
         "group": string,
@@ -44,7 +44,7 @@ Fields `login` and `pass` are plaintext
 ```javascript
 {
     "eventId": 3,
-    "transanctionId": int,
+    "transactionId": int,
     "data": {
         "token": string
     }
@@ -54,7 +54,7 @@ Fields `login` and `pass` are plaintext
 ```javascript
 {
     "eventId": 4,
-    "transanctionId": int,
+    "transactionId": int,
     "data": {
         "group": string,
         "errorMessage": string
@@ -66,7 +66,7 @@ Fields `login` and `pass` are plaintext
 ```javascript
 {
     "eventId": 5,
-    "transanctionId": int,
+    "transactionId": int,
     "data": {
         "token": string
     }
@@ -76,7 +76,7 @@ Fields `login` and `pass` are plaintext
 ```javascript
 {
     "eventId": 6,
-    "transanctionId": int,
+    "transactionId": int,
     "data": {
         "errorMessage": string
     }
@@ -87,7 +87,7 @@ Fields `login` and `pass` are plaintext
 ```javascript
 {
     "eventId": 7,
-    "transanctionId": int,
+    "transactionId": int,
     "data": {
         "oldPassword": string,
         "newPassword": string
@@ -98,7 +98,7 @@ Fields `login` and `pass` are plaintext
 ```javascript
 {
     "eventId": 8,
-    "transanctionId": int,
+    "transactionId": int,
     "data": {
         "errorMessage": string
     }
@@ -109,7 +109,7 @@ Fields `login` and `pass` are plaintext
 ```javascript
 {
     "eventId": 9,
-    "transanctionId": int,
+    "transactionId": int,
     "data": {}
 }
 ```
@@ -118,7 +118,7 @@ Group can be: "user", "admin"
 ```javascript
 {
     "eventId": 10,
-    "transanctionId": int,
+    "transactionId": int,
     "data": {
         "users": [
             {
@@ -138,7 +138,7 @@ Group can be: "user", "admin"
 ```javascript
 {
     "eventId": 11,
-    "transanctionId": int,
+    "transactionId": int,
     "data": {
         "username": string
     }
@@ -148,7 +148,7 @@ Group can be: "user", "admin"
 ```javascript
 {
     "eventId": 12,
-    "transanctionId": int,
+    "transactionId": int,
     "data": {
         "permissions": [
             {
@@ -167,7 +167,7 @@ Group can be: "user", "admin"
 ```javascript
 {
     "eventId": 13,
-    "transanctionId": int,
+    "transactionId": int,
     "data": {
         "name": string,
         "permissions": [
@@ -185,7 +185,7 @@ Group can be: "user", "admin"
 ```javascript
 {
     "eventId": 14,
-    "transanctionId": int,
+    "transactionId": int,
     "data": {
         "errorMessage": string
     }
@@ -196,7 +196,7 @@ Group can be: "user", "admin"
 ```javascript
 {
     "eventId": 15,
-    "transanctionId": int,
+    "transactionId": int,
     "data": {
         "username": string,
         "group": string
@@ -207,7 +207,7 @@ Group can be: "user", "admin"
 ```javascript
 {
     "eventId": 16,
-    "transanctionId": int,
+    "transactionId": int,
     "data": {
         "errorMessage": string
     }
@@ -218,7 +218,7 @@ Group can be: "user", "admin"
 ```javascript
 {
     "eventId": 17,
-    "transanctionId": int,
+    "transactionId": int,
     "data": {
         "username": string,
         "state": bool
@@ -229,7 +229,7 @@ Group can be: "user", "admin"
 ```javascript
 {
     "eventId": 18,
-    "transanctionId": int,
+    "transactionId": int,
     "data": {
         "errorMessage": string
     }
@@ -240,7 +240,7 @@ Group can be: "user", "admin"
 ```javascript
 {
     "eventId": 19,
-    "transanctionId": int,
+    "transactionId": int,
     "data": {
         "username": string,
     }
@@ -250,7 +250,7 @@ Group can be: "user", "admin"
 ```javascript
 {
     "eventId": 20,
-    "transanctionId": int,
+    "transactionId": int,
     "data": {
         "APIAccessSecretKey": string,
         "errorMessage": string
@@ -263,7 +263,7 @@ Group can be: "user", "admin"
 ```javascript
 {
     "eventId": 65,
-    "transanctionId": int,
+    "transactionId": int,
     "data": {}
 }
 ```
@@ -271,7 +271,7 @@ Group can be: "user", "admin"
 ```javascript
 {
     "eventId": 66,
-    "transanctionId": int,
+    "transactionId": int,
     "data": {
         "projects":[
             {
@@ -287,7 +287,7 @@ Group can be: "user", "admin"
 ```javascript
 {
     "eventId": 67,
-    "transanctionId": int,
+    "transactionId": int,
     "data": {
         "project": string,
     }
@@ -297,7 +297,7 @@ Group can be: "user", "admin"
 ```javascript
 {
     "eventId": 68,
-    "transanctionId": int,
+    "transactionId": int,
     "data": {
         "files": [
             {
@@ -320,7 +320,7 @@ Group can be: "user", "admin"
 ```javascript
 {
     "eventId": 69,
-    "transanctionId": int,
+    "transactionId": int,
     "data": {
         "project": string,
         "job": string
@@ -331,7 +331,7 @@ Group can be: "user", "admin"
 ```javascript
 {
     "eventId": 70,
-    "transanctionId": int,
+    "transactionId": int,
     "data": {
         "files": [
             {
@@ -362,7 +362,7 @@ Group can be: "user", "admin"
 ```javascript
 {
     "eventId": 71,
-    "transanctionId": int,
+    "transactionId": int,
     "data": {
         "project": string,
         "job": string,
@@ -379,7 +379,7 @@ Group can be: "user", "admin"
 ```javascript
 {
     "eventId": 72,
-    "transanctionId": int,
+    "transactionId": int,
     "data": {
         "errorMessage": string
     }
@@ -390,7 +390,7 @@ Group can be: "user", "admin"
 ```javascript
 {
     "eventId": 73,
-    "transanctionId": int,
+    "transactionId": int,
     "data": {
         "project": string,
         "oldName": string,
@@ -402,7 +402,7 @@ Group can be: "user", "admin"
 ```javascript
 {
     "eventId": 74,
-    "transanctionId": int,
+    "transactionId": int,
     "data": {
         "errorMessage": string
     }
@@ -413,7 +413,7 @@ Group can be: "user", "admin"
 ```javascript
 {
     "eventId": 75,
-    "transanctionId": int,
+    "transactionId": int,
     "data": {
         "project": string,
         "job": string,
@@ -425,7 +425,7 @@ Group can be: "user", "admin"
 ```javascript
 {
     "eventId": 76,
-    "transanctionId": int,
+    "transactionId": int,
     "data": {
         "status": int,
         "date": "YYYY-MM-DD HH:MM:SS",
