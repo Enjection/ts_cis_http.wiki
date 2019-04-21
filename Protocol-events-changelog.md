@@ -1,3 +1,5 @@
+### 21.04.19 12:00 fix typo
+Field `transanction` renamed to `transaction` in every message
 ### 20.04.19 15:15 update field naming
 | Event Id | Changes |
 | --- | --- |
