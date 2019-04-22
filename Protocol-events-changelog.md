@@ -9,7 +9,8 @@ Field `transanction` renamed to `transaction` in every message
 | 10 | field `user` renamed to `username` |
 | 11 | field `user` renamed to `username` |
 | 12 | field `name` renamed to `project` |
-| 13 | field `name` renamed to `project` |
+| 13 | field `name` renamed to `username` |
+|  | field `name` in `permissions` renamed to `project` |
 | 15 | field `name` renamed to `username` |
 | 17 | field `name` renamed to `username` |
 | 19 | field `name` renamed to `username` |
