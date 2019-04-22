@@ -169,7 +169,7 @@ Group can be: "user", "admin"
     "eventId": 13,
     "transactionId": int,
     "data": {
-        "name": string,
+        "username": string,
         "permissions": [
             {
                 "project": string,
