@@ -289,7 +289,7 @@ Group can be: "user", "admin"
     "eventId": 67,
     "transactionId": int,
     "data": {
-        "project": string,
+        "project": string
     }
 }
 ```
